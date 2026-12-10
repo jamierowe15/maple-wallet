@@ -1,6 +1,6 @@
 # How each job requirement is met
 
-Mobile Software Engineer I (iOS), req. R_1520654. Each line of the posting, and where this repo shows it.
+Mobile Software Engineer I (iOS). Each line of the posting, and where this repo shows it.
 
 ## Requirements
 | Posting requirement | Evidence in this repo |
